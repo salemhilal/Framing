@@ -1,0 +1,11 @@
+
+.icon-floppy:before { content: '\e800'; } /* '' */
+.icon-adjust:before { content: '\e801'; } /* '' */
+.icon-resize-small:before { content: '\e802'; } /* '' */
+.icon-resize-full:before { content: '\e803'; } /* '' */
+.icon-picture:before { content: '\e805'; } /* '' */
+.icon-check-empty:before { content: '\f096'; } /* '' */
+.icon-circle-empty:before { content: '\f10c'; } /* '' */
+.icon-circle:before { content: '\f111'; } /* '' */
+.icon-folder-open-empty:before { content: '\f115'; } /* '' */
+.icon-dot-circled:before { content: '\f192'; } /* '' */

@@ -1,0 +1,156 @@
+/**
+TODO: 
+  - Add a focus ring to the inputs
+  - give the buttons a "pressed" state
+
+*/
+
+/* CSS files add styling rules to your content */
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 2em;
+}
+
+.bg-near-black-transparent {
+  background: rgba(17, 17, 17, .9);
+}
+
+.bg-dark-ass-gray {
+  background: #121212;
+}
+
+.ui-width {
+  width: 100%;
+  max-width: 400px;
+}
+
+.shadow-light-red {
+/*   box-shadow: 0px 4px 1px black;  */
+  border-bottom: 0 none;
+  box-shadow: 0 4px 5px black;
+}
+
+#rendered-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1em;
+}
+
+/* .center {
+  padding-top: 30px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  max-width: 400px;
+} */
+
+.white {
+  color: white;
+}
+
+.hide {
+  display: none;
+}
+
+.sr-only {
+  /* 
+    hide inputs in a way that still makes them visible to screen readers 
+    https://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/
+  */
+	width: 0.1px;
+	height: 0.1px;
+	opacity: 0;
+	overflow: hidden;
+	position: absolute;
+	z-index: -1;
+}
+
+
+/*
+Ok all this shit here is to style the range sliders
+*/
+
+/* slider styling reset */
+input[type=range] {
+  -webkit-appearance: none; /* Hides the slider so that custom slider can be made */
+  width: 100%; /* Specific width is required for Firefox. */
+  background: transparent; /* Otherwise white in Chrome */
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+}
+
+input[type=range]:focus {
+  outline: none; /* Removes the blue border. You should probably do some kind of focus styling for accessibility reasons though. */
+}
+
+input[type=range]::-ms-track {
+  width: 100%;
+  cursor: pointer;
+
+  /* Hides the slider so custom styles can be added */
+  background: transparent; 
+  border-color: transparent;
+  color: transparent;
+}
+
+/* Track styling */
+
+
+input[type=range]::-moz-range-track {
+  width: 100%;
+  height: 4px;
+  cursor: pointer;
+  background: #3071a9;
+  border-radius: 1.3px;
+  border: 0.2px solid #010101;
+}
+
+
+
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 8.4px;
+  cursor: pointer;
+  box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
+  background: #3071a9;
+  border-radius: 1.3px;
+  border: 0.2px solid #010101;
+}
+
+
+input[type=range]:focus::-webkit-slider-runnable-track {
+  background: #367ebd;
+}
+
+input[type=range]::-ms-track {
+  width: 100%;
+  height: 8.4px;
+  cursor: pointer;
+  background: transparent;
+  border-color: transparent;
+  border-width: 16px 0;
+  color: transparent;
+}
+input[type=range]::-ms-fill-lower {
+  background: #2a6495;
+  border: 0.2px solid #010101;
+  border-radius: 2.6px;
+  box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
+}
+input[type=range]:focus::-ms-fill-lower {
+  background: #3071a9;
+}
+input[type=range]::-ms-fill-upper {
+  background: #3071a9;
+  border: 0.2px solid #010101;
+  border-radius: 2.6px;
+  box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
+}
+input[type=range]:focus::-ms-fill-upper {
+  background: #367ebd;
+}*/
